@@ -437,6 +437,7 @@ ul{margin:0;padding:0;list-style:none}
   body{font-size:16px}
   .wrap{padding:0 18px}
   .hero{padding:110px 0 40px;min-height:auto}
+  .hero-bg::after{background:linear-gradient(180deg,rgba(8,10,9,.9) 0%,rgba(8,10,9,.62) 40%,rgba(8,10,9,.9) 80%,var(--ink) 100%)}
   .hero h1{max-width:none;font-size:clamp(1.85rem,7.4vw,2.5rem);line-height:1.22}
   .hero h1 em{white-space:normal}
   .hero-eyebrow{font-size:12px;padding:7px 13px;margin-bottom:18px}
